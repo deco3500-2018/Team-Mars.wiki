@@ -106,7 +106,7 @@ Final Report: Report for our final prototype. |
 | Team Name: | Team Mars |          
 | Github URL: | https://github.com/deco3500-2018/Team-Mars |  
 
-| Team Member: |   | 
+| Team Member 1: |   | 
 | ----  |  ----  | 
 | Name | Yi Zou (44231040) |          
 | Program of Study | Master of Interaction Design |  
@@ -116,7 +116,7 @@ Final Report: Report for our final prototype. |
 | Aspirations and Goals | Acquire social and mobile knowledge，Improve report writing and research skill，Be more confident when answering the questions and presenting| 
 | Duties | I will take charge of early research for the whole project and prototype. Meanwhile, I have the duty of designing user interface, including graphic design, interview, and observation activities. Part of the prototype design and development.| 
 
-| Team Member: |   | 
+| Team Member 2: |   | 
 | ----  |  ----  | 
 | Name | Zhou Xia (43846568) |          
 | Program of Study | Bachelor of Multimedia Design |  
@@ -126,7 +126,7 @@ Final Report: Report for our final prototype. |
 | Aspirations and Goals | Acquire social and mobile knowldege，Improve research skills，Improve design and prototype skills，Break language barriers via this project| 
 | Duties | I am the leader in this team. I take responsibility for team communication and work allocation. Also, I am the designer in this team, so I will do the interface graphic design ,early research and prototype.| 
 
-| Team Member: |   | 
+| Team Member 3: |   | 
 | ----  |  ----  | 
 | Name | Jiaiqian Xie (4414583) |          
 | Program of Study | Bachelor of Multimedia Design |  
@@ -136,7 +136,7 @@ Final Report: Report for our final prototype. |
 | Aspirations and Goals | Imorove advanced programing，Better understanding critical thinking in design process，Better understanding HCI principle| 
 | Duties | I will be responsible for both front-end and back-end coding. At same time, I will also be part of data collection such as user testing and interview question.| 
 
-| Team Member: |   | 
+| Team Member 4: |   | 
 | ----  |  ----  | 
 | Name | Hao Lin (44052722) |          
 | Program of Study | Bachelor of Multimedia Design |  
