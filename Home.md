@@ -146,11 +146,56 @@ Final Report: Report for our final prototype. |
 | Duties |  take responsibility for prototype design, from low fidelity to high. Meanwhile, I have the duty of prototype iteration, such as background research, interview, user testing, and evaluation. | 
 
 ## 4. SCORE Analysisn
-**4.1 Introduction**
-**4.2 Introduction**
-**4.3 Introduction**
-**4.4 Introduction**
-
+ 
+### SCORE Analysis (Team)
+ 
+**• Strengths**
+ 
+o We have a team leader who are experienced at coordinating teamwork and have deep understanding in HCI principles and knowledge.
+ 
+o We have a team member who is doing master of IT and have high-end skills in the areas of user experience design.
+ 
+o We also have two experienced coders and each of them has worked on more than 5 Unity projects.
+ 
+o We don’t need to adopt new skills during the working process of this project, which will save us a lot of time.
+  
+o All team members will work very hard with average 14 hours per week on this project.
+ 
+**• Challenges**
+ 
+o The biggest challenges for our team must be time management. Because every member has reached his/her final year and has tons of things to do for each course in this semester. As a result, although we are all highly skilled and experienced, time would still be a big issue for us. 
+ 
+ 
+### SCORE Analysis (Project)
+ 
+*• Strengths**
+ 
+o For our project, it is pretty easy for us to deeply dive into our user groups. There is a very big Chinese community (not only limit in people from China but Chinese people from all over the world) in Brisbane and we can conduct surveys, interviews, observations and user testing with them easily.
+ 
+o One team member is also a member in a church association. He can easily get useful data from different people from around the world. 
+ 
+o As we mentioned above, we are going to design a glasses-like product, which can be easily developed with Unity 3D since there are many free accessible 3D models of glasses can be found online.
+ 
+**• Challenges**
+o According to the feedback after the concept presentation, we are trying to provide a solution that can achieve something very big, which requires a lot of works on researching and prototype development. However, this may cost lots of time but end up achieving nothing.
+ 
+o Although a glasses-like product is easy to be prototyped according to its appearance, however, it is nearly impossible to make a prototype that can do live, accurate translation before the due date of this project.
+ 
+**• Options: Opportunity/Risk**
+ 
+o If we narrow our topic (problem) to be more specific and less trick, we will be more likely to resolve it with existed social mobile technologies and get a higher mark.
+ 
+o However, this would be a risk to completely deviate what we really want to do from the beginning, which means that what we have done will become meaningless.
+ 
+o We can keep our original concept if we are able to achieve our goal perfectly， we will get a pretty decent mark. Otherwise, we may end up making lots of effort without achieving anything and losing marks because of this.
+ 
+**• Responses**
+ 
+o Providing supports and helps even only mentally instead of questioning or judging.
+ 
+o Pointing out our issues with useful suggestions.
+ 
+ 
 ## 5. Reference
 Language is main barrier to foreigners wanting to work in Japan. (2018). Nikkei Asian Review, Nikkei Asian Review, 15 August 2018.
 
