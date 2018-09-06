@@ -1,9 +1,9 @@
 ## 1. Project Describation
-1.1 Introduction:
+**1.1 Introduction**
 
 According to previous research, our team decided to design a project which help users to break the communication barriers featured by language and culture difference. Language play a significant role in communication barriers, especially for face to face communication. The lack of understanding other language not only leads to the inconvenience for people but also might influence their study and career. Therefore, we plan to design a digital translator called translation glasses in order to help users understand foreign languages. We are trying to achieve that people can communicate with others without language barrier via using our translator. In other words, we want to solve the communication issues when people have conversations by using different languages. 
 
-1.2 Domain And Problem Space：
+**1.2 Domain And Problem Space**
 
 The domain we are working is breaking down barriers. The specific problem we are exploring is to break the communication barriers caused by language and culture difference. According to some combined domain research from studio, our peers indicates that such barriers is common in our life. 
 
