@@ -168,7 +168,7 @@ o The biggest challenges for our team must be time management. Because every mem
  
 ### SCORE Analysis (Project)
  
-*• Strengths**
+**• Strengths**
  
 o For our project, it is pretty easy for us to deeply dive into our user groups. There is a very big Chinese community (not only limit in people from China but Chinese people from all over the world) in Brisbane and we can conduct surveys, interviews, observations and user testing with them easily.
  
