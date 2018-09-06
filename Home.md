@@ -26,6 +26,8 @@ To be able to achieve our project aim, we are going to follow a design process a
 
 ![design process](https://caccstudiov.files.wordpress.com/2015/01/design-process.gif)
 
+  Figure 1.0:Design Process (Pinterest, 2011)
+
 | Week7 | 
 | ----  | 
 | *  Define The Problem: 
