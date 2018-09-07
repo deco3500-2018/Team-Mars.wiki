@@ -1,23 +1,26 @@
 ## 1. Project Describation
 **1.1 Introduction**
 
-According to previous research, our team decided to design a project which help users to break the communication barriers featured by language and culture difference. Language play a significant role in communication barriers, especially for face to face communication. The lack of understanding other language not only leads to the inconvenience for people but also might influence their study and career. Therefore, we plan to design a digital translator called translation glasses in order to help users understand foreign languages. We are trying to achieve that people can communicate with others without language barrier via using our translator. In other words, we want to solve the communication issues when people have conversations by using different languages. 
+According to previous research, our team decided to design a project which helps users to break the communication barriers featured by language and culture difference. Language plays a significant role in communication barriers, especially for face to face communication. The lack of understanding other languages not only leads to the inconvenience for people but also might influence their study and career. Therefore, we plan to design a digital translator called translation glasses in order to help users understand foreign languages. We are trying to achieve that people can communicate with others without the language barrier via using our translator. In other words, we want to solve the communication issues when people have conversations by using different languages. 
 
 **1.2 Domain And Problem Space**
 
-The domain we are working is breaking down barriers. The specific problem we are exploring is to break the communication barriers caused by language and culture difference. According to some combined domain research from studio, our peers indicates that such barriers is common in our life. 
+The domain we are working on is breaking down barriers. The specific problem we are exploring is to break the communication barriers caused by language and culture difference. According to some combined domain research from the studio, our peers indicates that such barriers are common in our life. 
 
-Currently, because of globalisation, there is a growing trend in communication with foreign language. People have more opportunities to exposure in a multi-language environment. In this case, facing communication barriers because a common phenomenon in daily life. Linguistic globalisation in intensified communication and travel has a closer relationship with other sectors such as business and education (Sawir, 2005). However, it is a challenge when people are working and living while them have to communicate with foreign language or in other country. As for  foreigner employee, it is difficult for them to hurt a job and adopt the unfamiliar language environment. According to Nikkei Asian Review, 52% participants cited language is the most significant hurdle to working in Japan as a foreign national (2018). Such language barriers causes low work efficiency. Madera, Juan M, et al claimed that employees with different culture is lack of understanding caused by communication barriers, thereby leading to ineffective management in foodservice establishments (2013). Similar scenario not only happen in workplace, but also it would affect in the immigrants' daily life. According to W03P13 pairs research, they said that when immigrants walk into a new environment, they often find some new aspects such as a different culture and language which will influence their ability to understand their surroundings. For instance, W03P03 pairs said that non-English refugees would face the challenges of understanding, when they seek health services in another country by using another language.
+Currently, because of globalisation, there is a growing trend in communication with foreign language. People have more opportunities to exposure in a multi-language environment. In this case, facing communication barriers because of a common phenomenon in daily life. Linguistic globalisation in intensified communication and travel has a closer relationship with other sectors such as business and education (Sawir, 2005). However, it is a challenge when people are working and living while they have to communicate with the foreign language or in other country. As for foreigner employee, it is difficult for them to hurt a job and adopt the unfamiliar language environment. According to Nikkei Asian Review, 52% participants cited language is the most significant hurdle to working in Japan as a foreign national (2018). Such language barriers cause low work efficiency. Madera, Juan M, et al claimed that employees with the different culture are lack of understanding caused by communication barriers, thereby leading to ineffective management in foodservice establishments (2013). The similar scenario not only happens in the workplace but also it would affect in the immigrants' daily life. According to W03P13 pairs research, they said that when immigrants walk into a new environment, they often find some new aspects such as a different culture and language which will influence their ability to understand their surroundings. For instance, W03P03 pairs said that non-English refugees would face the challenges of understanding when they seek health services in another country by using another language.
 
 We believe that the lack of language proficiency will exacerbate communication barriers. Therefore, we are developing a smart translator to help users understand language and then communicate with others.
 
 **1.3 Design Opportunity / Concept**
 
-As mentioned, our project concept is to design a translation glasses in order to help users to understand other language. We also aims to improve the efficiency and experience of multi-language communication. Our targeted audience is non-native speakers and migrant population (such as foreign workers, immigrants and refugees). When people communicate with others in a language diverse conversation and environment, they can wear the glasses and it will translate the language into subtitle and supported images. 
+As mentioned, our project concept is to design a translation glasses in order to help users to understand other languages. We also aim to improve the efficiency and experience of multi-language communication. Our targeted audience is non-native speakers and migrant population (such as foreign workers, immigrants, and refugees). When people communicate with others in a language diverse conversation and environment, they can wear the glasses and it will translate the language into subtitle and supported images. 
 
-This translation glasses can receive sound signal from speaker and then translate the sentence into user’s native language subtitle. As for the technology rationale, we use the Google glasses technical principle to show information. Google glasses provides a lot of smart functions including graphic display. We focus on translation by subtitle and pictures demonstration, so we will delete majority of redundant features and only maintain information display functions. If the system detect the user still get confused, it will provide more supported images instead of  text-based sentence. Xing, Baixi, et al report that “pupil features were reliable for identifying human emotion states, and also provided various effective methods (2016)”.  He also offers an evidence that the accuracy in categorizing positive and negative emotions by  neural network classification methods is over 90% (2016). Therefore, it is possible to install an detector on glasses and analysis users’ emotion by pupil.
+This translation glasses can receive the sound signal from a speaker and then translate the sentence into the user’s native language subtitle. As for the technical rationale, we use the Google glasses technical principle to show information. Google glasses provides a lot of smart functions including graphics display. We focus on translation by subtitle and pictures demonstration, so we will delete the majority of redundant features and only maintain information display functions. If the system detects the user still get confused, it will provide more supported images instead of the text-based sentence. Xing, Baixi, et al report that “pupil features were reliable for identifying human emotion states, and also provided various effective methods (2016)”.  He also offers an evidence that the accuracy in categorizing positive and negative emotions by neural network classification methods is over 90% (2016). Therefore, it is possible to install a detector on glasses and analysis users’ emotion by the pupil.
 
-Other function is that this glass has a micro-camera which can scan object . When users stare on an object in a “confusion” emotional status, the camera scans the item and translate into corresponding words. For example, a foreigner is shopping and he/she want to buy apples, but he/she do not know what is the name of apples in English. The camera scan it and return words “apple” in English. In this case, this foreigner is able to talk with salers and buy apple. We provide image support service on the glass is because, visual processing representation can help users to understand and remember the meaning of language clearly. Based on research from Madera, et al, visual aids or using pictures is highly specialized for learning language because when people use their image memory system, their brain maximize information processing ability of the image and memory it (2013). 
+Another function is that this glass has a micro-camera which can scan the object. When users stare at an object in a “confusion” emotional status, the camera scans the item and translate into corresponding words. For example, a foreigner is shopping and he/she want to buy apples, but he/she do not know what is the name of apples in English. The camera scans it and returns the words “apple” in English. In this case, this foreigner is able to talk with saler and buy apple. We provide image support service on the glass is because visual processing representation can help users to understand and remember the meaning of language clearly. Based on research from Madera, et al, visual aids or using pictures is highly specialized for learning the language because when people use their image memory system, their brain maximizes information processing ability of the image and memory it (2013). 
+
+**1.4 Social mobile theory and the project**
+According to the social mobile course, we learned that “all uses of software that supported interacting groups, even if the interaction was offline.”, which is a social software term claimed by Clay Shirky 2002. (Shirky, n.d.) For our project, we aim to help users understand foreign languages and achieve the goal that people can communicate with others without language barrier in an interactive way, which can be supported and developed by social mobile theory. 
 
 
 ## 2.  Work Plan 
@@ -31,24 +34,24 @@ To be able to achieve our project aim, we are going to follow a design process a
 | Week7 | 
 | ----  | 
 | *  Define The Problem: 
-Online research: All team members have to do some research based on communication barriers, list all issues they find interesting and prepare for team meeting.
+Online research: All team members have to do some research based on communication barriers, list all issues they find interesting and prepare for the team meeting.
 Team meeting: This team meeting is to define our domain problem based on everyone’s research, after this meeting our group will have a final decision for our domain problem.| 
 | *  Collect Information:
 Online Questionnaire: Online questionnaire will be used to collect information to identify our target user and understand their needs and want.
-Interview:  Based on our questionnaire outcome we will evaluate some interview questions for our target user. It allow us discover more in more detail about their needs and what.
-Observation: Observation might required to find out how existing technology deal with communication barrier.|
+Interview:  Based on our questionnaire outcome we will evaluate some interview questions for our target user. It allows us to discover more in more detail about their needs and what.
+Observation: Observation might be required to find out how existing technology deal with the communication barrier.|
 | *  Brainstorm and Analyze:
-Analyze: Analyze information we collected from previous step, identify user’s goal and come up with solutions.
+Analyze: Analyze the information we collected from the previous step, identify user’s goal and come up with solutions.
 Brainstorm: Brainstorming based on our solution and discuss how to implement our solution into technology.| 
  
 | Week8 | 
 | ----  | 
 | *  Develop: 
-Prototype1: Build our first prototype based on our Brainstorm and analyze outcome.| 
+Prototype1: Build our first prototype based on our Brainstorm and analyze the outcome.| 
 | *  Feedback:
-UserTest: After build our first prototype, we will have a user test to find it’s drawback.
+UserTest: After building our first prototype, we will have a user test to find it’s the drawback.
 Interview: Interview question will be provided after user test, the question will be based on our UserTest outcome.
-Observation: During UserTest, we need to take notes for user’s behaviour, this is used to generates possible improvement for our next prototype.|
+Observation: During UserTest, we need to take notes for user’s behavior, this is used to generates possible improvement for our next prototype.|
 
 | Week9-10 | 
 |   ----   | 
@@ -124,7 +127,7 @@ Final Report: Report for our final prototype. |
 | Strengths | Aesthetic and grapic design，Idea generation，HCI principle and understanding，User test technique，Cooperation and team work| 
 | Weaknesses | Advanced programing，Critical thinking in design process|          
 | Aspirations and Goals | Acquire social and mobile knowldege，Improve research skills，Improve design and prototype skills，Break language barriers via this project| 
-| Duties | I am the leader in this team. I take responsibility for team communication and work allocation. Also, I am the designer in this team, so I will do the interface graphic design ,early research and prototype.| 
+| Duties | I am the leader in this team. I take responsibility for team communication and work allocation. Also, I am the designer in this team, so I will do the interface graphic design, early research ，and prototype.| 
 
 | Team Member 3: |   | 
 | ----  |  ----  | 
@@ -198,10 +201,14 @@ o Pointing out our issues with useful suggestions.
  
  
 ## 5. Reference
+
 Language is main barrier to foreigners wanting to work in Japan. (2018). Nikkei Asian Review, Nikkei Asian Review, 15 August 2018.
 
 Madera, J., Dawson, M., Neal, J., & Busch, K. (2013). Breaking A Communication Barrier: The Effect of Visual Aids in Food Preparation on Job Attitudes and Performance. Journal of Hospitality & Tourism Research, 37(2), 262-280.
 
 Sawir, Erlenawati. (2005). Language Difficulties of International Students in Australia: The Effects of Prior Learning Experience. International Education Journal, 6(5), 567-580.
 
+Shirky, C. (n.d.). Group as User: Flaming and the Design of Social Software. The Best Software Writing I, pp.211-221.
+
 Xing, B., Zhang, L., Gao, J., Yu, R., & Lyu, R. (2016). Barrier-free affective communication in MOOC study by analyzing pupil diameter variation. SIGGRAPH ASIA 2016 Symposium on Education, 1-8.
+
