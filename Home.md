@@ -177,6 +177,7 @@ o One team member is also a member in a church association. He can easily get us
 o As we mentioned above, we are going to design a glasses-like product, which can be easily developed with Unity 3D since there are many free accessible 3D models of glasses can be found online.
  
 **• Challenges**
+ 
 o According to the feedback after the concept presentation, we are trying to provide a solution that can achieve something very big, which requires a lot of works on researching and prototype development. However, this may cost lots of time but end up achieving nothing.
  
 o Although a glasses-like product is easy to be prototyped according to its appearance, however, it is nearly impossible to make a prototype that can do live, accurate translation before the due date of this project.
