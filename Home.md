@@ -20,6 +20,7 @@ This translation glasses can receive the sound signal from a speaker and then tr
 Another function is that this glass has a micro-camera which can scan the object. When users stare at an object in a “confusion” emotional status, the camera scans the item and translate into corresponding words. For example, a foreigner is shopping and he/she want to buy apples, but he/she do not know what is the name of apples in English. The camera scans it and returns the words “apple” in English. In this case, this foreigner is able to talk with saler and buy apple. We provide image support service on the glass is because visual processing representation can help users to understand and remember the meaning of language clearly. Based on research from Madera, et al, visual aids or using pictures is highly specialized for learning the language because when people use their image memory system, their brain maximizes information processing ability of the image and memory it (2013). 
 
 **1.4 Social mobile theory and the project**
+
 According to the social mobile course, we learned that “all uses of software that supported interacting groups, even if the interaction was offline.”, which is a social software term claimed by Clay Shirky 2002. (Shirky, n.d.) For our project, we aim to help users understand foreign languages and achieve the goal that people can communicate with others without language barrier in an interactive way, which can be supported and developed by social mobile theory. 
 
 
