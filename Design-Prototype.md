@@ -52,10 +52,10 @@ We will mainly focus on immigrant as our taget user, so sunny bank will be our i
 
 **4.2 Users’ requirement:**
 
-##5. Design
+## 5. Design
 **5.1 Design Opportunity:**
 
-##6. Interactive Prototype
+## 6. Interactive Prototype
 **6.1 The Purpose:**
 					
 **6.2 The Form:**
