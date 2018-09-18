@@ -48,9 +48,9 @@ We will mainly focus on immigrant as our taget user, so sunny bank will be our i
 **3.5 Cultural Probe**
 
 ## 4. Analysis
-**4.1 Affinity diagram:**
+**4.1 Affinity Diagram:**
 
-**4.2 Users’ requirement:**
+**4.2 Users’ Requirement:**
 
 ## 5. Design
 **5.1 Design Opportunity:**
