@@ -12,7 +12,7 @@ Our team decided to design a project which help users to break the communication
 
 **2.4 Prototype and System Development:**
 
-**2.5 Feedback Outcome Evaluation: **
+**2.5 Feedback Outcome Evaluation:**
 
 **2.6 Reflection and Improvement:**
 
