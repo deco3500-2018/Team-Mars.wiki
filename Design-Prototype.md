@@ -2,6 +2,8 @@
 
 Our team decided to design a project which help users to break the communication barriers caused by language and culture difference. Specifically, the domain problem we are exploring is to help immigrant and refugee to study secondary language when they are taking related educational service.
 
+**Target Audience:**
+
 ## 2. Process Description
 
 **2.1 Problem Domain Defining:**
@@ -12,7 +14,7 @@ Our team decided to design a project which help users to break the communication
 
 **2.4 Prototype and System Development:**
 
-**2.5 Feedback Outcome Evaluation: **
+**2.5 Feedback Outcome Evaluation:**
 
 **2.6 Reflection and Improvement:**
 
@@ -26,8 +28,8 @@ Our team decided to design a project which help users to break the communication
 
 Regarding to our research and online questionnaires it shows people are often struggle with  language and culture difference are the main features in communication barrier. To be able to find out how they deal with communication barrier at current stage, we are going to ask following questions:
 
-|   |  Question  | 
-| ----  |  ----  | 
+|       |  Question  | 
+| ----  |  --------  | 
 | 1 | What did you find most difficult when you communicate with people who do not speak your language? |          
 | 2 | How will you communicate if you cannot understand their language? |  
 | 3 | What kind of translator you using? |          
