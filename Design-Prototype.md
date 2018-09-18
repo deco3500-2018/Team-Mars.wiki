@@ -70,15 +70,17 @@ Regarding to our research and online questionnaires it shows people are often st
 We will mainly focus on immigrant as our taget user, so sunny bank will be our interview region. In addition, we would like to interview people with different age group, because we believe people from different age group might come up with different expectations on technology. Though our interview, we are going to find out user’s requirement, how existing technology help them, improvement and disadvantages.
 
 **3.5 Cultural Probe**
+
 Our group would like to conduct cultural probe in the early stage of the design process. 
 Since cultural probe could provide understanding of the user experience and create empathy to the users, cultural probe is a good way to allow our designers to think more about the user context or contextual changes. 
 As for our group project, our intended user is immigrant. We would like to explore more about immigrant living experience, feelings, and interaction ways.
+
 There will be three main method, diary, workbook, and map sticker, which are given to users for them to note down daily events, feelings or interactions in their living space, these three different medias could provide different perspectives.
 Here is the Ethnographic Methods (cultural probe) steps:
 
-Diary - log users(participants) information, ask users to write daily basis information on the diary, which can be photo or words.
+→Diary - log users(participants) information, ask users to write daily basis information on the diary, which can be photo or words.
 
-Workbook- give users(participants) tasks/ exercises to do, users can add pics, newspapers, write things on it.
+→Workbook- give users(participants) tasks/ exercises to do, users can add pics, newspapers, write things on it.
 Map sticker- let users mark places on the map, which is relevant to our research topic.
 
 Cultural probe can be used to get to know more about the users and their culture better, and build a good relationship between users and designers. Cultural probes are used to reveal some culture and human interaction like emotions, values, and connections. 		
