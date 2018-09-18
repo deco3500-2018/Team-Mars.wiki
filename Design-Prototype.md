@@ -24,8 +24,11 @@ In order to achieve our project aim, we are going to follow a design process as 
 
 **3.1 Academic studies:**
 
+**3.2 Observations:**
 
-**3.4 Surveys**
+**3.3 Interviews:**
+
+**3.4 Surveys:**
 
 Regarding to our research and online questionnaires it shows people are often struggle with  language and culture difference are the main features in communication barrier. To be able to find out how they deal with communication barrier at current stage, we are going to ask following questions:
 
