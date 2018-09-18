@@ -28,6 +28,27 @@ In order to achieve our project aim, we are going to follow a design process as 
 
 **3.3 Interviews:**
 
+Our group project will conduct interview to gather qualitative data in the early process of design. We will use face to face interview and get more in-depth valuable information during the research, including users’ opinions and ideas on the immigrant communication barrier issues. The interview questions are below;			
+Interview questions 		
+		
+1. Do you have any experience of communication barrier when you immigrate to another country? 		
+				
+→ participants will recall their personal experiences and present their own emotional feelings and ideas,  create empathy to the users. Designers can have a deeper understanding of the user experience and behaviors.
+	
+2. What do you think of the reasons for the communication barriers? 						
+→From this question, we know the reason why participants have trouble in communication, we can gain insights of the user interaction way and ideas. Furthermore, we can access to functionality ideas to optimize our design process. 
+						
+3. Do you notice the disadvantage that communication barrier brings to you?					
+→Use this question to know whether users pay attention to/ care this problem. Moreover, designers can analyze the impact of the issue for the user.
+												
+4. Do you have a good solution to break the barrier?						
+→This question can  figure out the usability and functionality ideas from users which can adopt for our own product.  It is also a great access to avoid some useless functions.
+						
+5. Have you ever try to use digital device to break the communication/ language barrier? What kind of system?
+					
+→Trying to know whether user have interests in using digital device to solve the issue. Find some functionality and utility insights from the participants. 
+
+
 **3.4 Surveys:**
 
 Regarding to our research and online questionnaires it shows people are often struggle with  language and culture difference are the main features in communication barrier. To be able to find out how they deal with communication barrier at current stage, we are going to ask following questions:
