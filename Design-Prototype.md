@@ -18,4 +18,23 @@ Our team decided to design a project which help users to break the communication
 
 ## 3. Research
 
+
 **3.1 Academic studies:**
+
+
+**3.4 Surveys**
+
+Regarding to our research and online questionnaires it shows people are often struggle with  language and culture difference are the main features in communication barrier. To be able to find out how they deal with communication barrier at current stage, we are going to ask following questions:
+
+|   |  Question  | 
+| ----  |  ----  | 
+| 1 | What did you find most difficult when you communicate with people who do not speak your language? |          
+| 2 | How will you communicate if you cannot understand their language? |  
+| 3 | What kind of translator you using? |          
+| 4 |How often do you use it? Why?|          
+| 5 | If you could, how would you redesign it to make It more convenient? | 
+| 6 | Did you ever use real-time translator before?  |
+| 7 | How you think about it??  |
+| 8 | Compare with the translator you current using, which one you more prefer, why?  |
+
+We will mainly focus on immigrant as our taget user, so sunny bank will be our interview region. In addition, we would like to interview people with different age group, because we believe people from different age group might come up with different expectations on technology. Though our interview, we are going to find out user’s requirement, how existing technology help them, improvement and disadvantages.
