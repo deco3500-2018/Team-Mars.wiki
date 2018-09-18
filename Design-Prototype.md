@@ -3,7 +3,9 @@
 Our team decided to design a project which help users to break the communication barriers caused by language and culture difference. Specifically, the domain problem we are exploring is to help immigrant and refugee to study secondary language when they are taking related educational service.
 
 **1.1 Target Audience:**
-
+ 
+We would like to choose language learners aged 30 and above who are immigrants or refugees as our target audience because, according to our domain research, the main cause of low quality of foreign language education for non-native speakers is the cultural difference.
+ 
 ## 2. Process Description
 In order to achieve our project aim, we are going to follow a design process as show on figure 1.0 as circulations for producing a proof-of-concept prototype. There are 5 core steps for each loop including defining problem domain, collecting research data,  analyzing , prototyping, evaluating Feedbacks and Improving the project.
 
