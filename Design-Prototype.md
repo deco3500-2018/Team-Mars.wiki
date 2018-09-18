@@ -46,3 +46,11 @@ Regarding to our research and online questionnaires it shows people are often st
 We will mainly focus on immigrant as our taget user, so sunny bank will be our interview region. In addition, we would like to interview people with different age group, because we believe people from different age group might come up with different expectations on technology. Though our interview, we are going to find out user’s requirement, how existing technology help them, improvement and disadvantages.
 
 **3.5 Cultural Probe**
+
+## 4. Analysis
+**4.1 Affinity diagram**
+
+**4.2 Users’ requirement**
+
+## 5. Design
+**5.1 Design opportunity**
