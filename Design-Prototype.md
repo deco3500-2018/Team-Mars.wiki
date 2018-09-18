@@ -54,6 +54,12 @@ We will mainly focus on immigrant as our taget user, so sunny bank will be our i
 
 ## 5. Design
 **5.1 Design Opportunity:**
+1.3 Design Opportunity / Concept: 
+our project concept is to design a translation glasses in order to help users to understand other language. We also aims to improve the efficiency and experience of multi-language communication. Our targeted audience is non-native speakers and migrant population (such as foreign workers, immigrants and refugees). When people communicate with others in a language diverse conversation and environment, they can wear the glasses and it will translate the language into subtitle and supported images. 
+
+This translation glasses can receive sound signal from speaker and then translate the sentence into user’s native language subtitle. As for the technology rationale, we use the Google glasses technical principle to show information. Google glasses provides a lot of smart functions including graphic display. We focus on translation by subtitle and pictures demonstration, so we will delete majority of redundant features and only maintain information display functions. If the system detect the user still get confused, it will provide more supported images instead of  text-based sentence. Xing, Baixi, et al report that “pupil features were reliable for identifying human emotion states, and also provided various effective methods (2016)”.  He also offers an evidence that the accuracy in categorizing positive and negative emotions by  neural network classification methods is over 90% (2016). Therefore, it is possible to install an detector on glasses and analysis users’ emotion by pupil.
+
+Other function is that this glass has a micro-camera which can scan object . When users stare on an object in a “confusion” emotional status, the camera scans the item and translate into corresponding words. For example, a foreigner is shopping and he/she want to buy apples, but he/she do not know what is the name of apples in English. The camera scan it and return words “apple” in English. In this case, this foreigner is able to talk with salers and buy apple. We provide image support service on the glass is because, visual processing representation can help users to understand and remember the meaning of language clearly. Based on research from Madera, et al, visual aids or using pictures is highly specialized for learning language because when people use their image memory system, their brain maximize information processing ability of the image and memory it (2013). 
 
 ## 6. Interactive Prototype
 **6.1 The Purpose:**
@@ -65,3 +71,10 @@ We will mainly focus on immigrant as our taget user, so sunny bank will be our i
 **6.4 Evaluation Outcome and Reflection:**
 
 ## Reference:
+Language is main barrier to foreigners wanting to work in Japan. (2018). Nikkei Asian Review, Nikkei Asian Review, 15 August 2018.
+
+Madera, J., Dawson, M., Neal, J., & Busch, K. (2013). Breaking A Communication Barrier: The Effect of Visual Aids in Food Preparation on Job Attitudes and Performance. Journal of Hospitality & Tourism Research, 37(2), 262-280.
+
+Sawir, Erlenawati. (2005). Language Difficulties of International Students in Australia: The Effects of Prior Learning Experience. International Education Journal, 6(5), 567-580. 
+
+Xing, B., Zhang, L., Gao, J., Yu, R., & Lyu, R. (2016). Barrier-free affective communication in MOOC study by analyzing pupil diameter variation. SIGGRAPH ASIA 2016 Symposium on Education, 1-8.
