@@ -21,8 +21,33 @@ In order to achieve our project aim, we are going to follow a design process as 
 
 ## 3. Research
 
-
 **3.1 Academic studies:**
+
+-3.1.1 The factors cause language barriers
+Refugee and immigrant face the language barriers and culture difference  exacerbates these communication barriers. In order to to ease language barriers, Providing linguistic education and related supported services are common methods. However, such educational services are influenced by many features such as gendered, cultural and socio-political factors (). 
+
+-3.1.2 The impact of language barriers
+The lack of understanding other language ability not only leads to the inconvenience for people but also might influence their life, study and career.
+
+Firstly, people required secondary language such as to interact effectively with other in daily life. For instance, W03P03 pairs said that non-English refugees would face the challenges of understanding, when they seek health services in another country by using another language.
+					
+Secondly, language barriers challenge people when they are working in other country and they have to communicate with foreign language. As for these foreigner employee, it is difficult for them to hurt a job and adopt the unfamiliar language environment. According to Nikkei Asian Review, 52% participants cited language is the most significant hurdle to working in Japan as a foreign national (2018). Such language barriers causes low work efficiency. Madera, Juan M, et al claimed that employees with different culture is lack of understanding caused by communication barriers, thereby leading to ineffective management in foodservice establishments (2013).
+
+-3.1.3 The challenge and its effect of cultural factor in language education 
+There are different cultural factors affect learning degree in language education. 
+
+Cultural factors impedes the ability of Karen women to obtain education opportunities, such as traditional cultural customs, the societal impact of protracted persecution, forced displacement and camp confinement (). Karen culture leads to their people are extremely shy, passive and reluctant to complain. Such personality leads to that they study English in a passive and inactive way.
+
+Other cultural factor which hinder Karen women to achieve English language skill is that they are fear to experiences a new environment without sufficient knowledge regarding local rights, responsibilities and cultural customs (). 
+
+Karen women suffer negative cultural environment such as experiencing racism, humiliation, abuse, torture and trauma (). As a result, they are not confident to interaction with a broader world, thereby valuing family more. They focus on taking responsibilities on caring for children and the elderly. Family tasks make Karen women had not adequate time to complete and devote language study.  For example, “I already completed 510 hours [at AMEP], now I need to look after my father- in-law.” Thus, it is not efficient to help them to improve their English. Even worse is that it would make mothers struggled with maintaining parental authority and confidence, when  they become reliant on their children’s greater English language proficiency. 
+
+-3.1.4 The consequence of  language barriers 
+If immigrant and refugee are not able to minimize the negative influence of cultural factor, their performance in English study would be not satisfactory sometimes.  
+
+Due to Karen cultural identity, they likely to feel shame, anxious and pressure encountered lack of language proficiency. These psychosocial challenges leads to English language and communication difficulties. Consequently, It is difficult that building the confidence and trust of Karen women to communicate () because they are fear to talk in English.
+
+
 
 **3.2 Observations:**
 
